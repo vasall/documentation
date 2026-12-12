@@ -1,0 +1,6 @@
+docs/*
+!docs/index.md
+site/
+.venv/
+.cache/
+zensical.generated.toml
